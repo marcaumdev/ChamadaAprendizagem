@@ -1,17 +1,17 @@
 {
   "metadata": {
-    "atualizado_em": "24/11/2026 08:08:23",
-    "data_execucao": "24/11/2026",
+    "atualizado_em": "27/11/2026 17:05:22",
+    "data_execucao": "27/11/2026",
     "total_registros": 29,
     "turmas_disponiveis": [
       "1° Semestre",
       "3° Semestre"
     ],
-    "dias_decorridos": 31,
-    "aulas_decorridas": 310,
+    "dias_decorridos": 32,
+    "aulas_decorridas": 320,
     "total_dias_curso": 40,
     "total_aulas_curso": 400,
-    "proxima_aula": "27/11/2026"
+    "proxima_aula": "30/11/2026"
   },
   "kpis": [
     {
@@ -23,21 +23,21 @@
     },
     {
       "titulo": "Aulas Ministradas",
-      "valor": "310 de 400 Aulas",
-      "subtexto": "31 de 40 Dias de aula ocorridos até hoje",
+      "valor": "320 de 400 Aulas",
+      "subtexto": "32 de 40 Dias de aula ocorridos até hoje",
       "icone": "fa-calendar-check",
       "cor": "purple"
     },
     {
       "titulo": "Frequência Média Geral",
-      "valor": "85.4%",
+      "valor": "85.3%",
       "subtexto": "Presença média dos alunos Google",
       "icone": "fa-chart-line",
       "cor": "blue"
     },
     {
       "titulo": "Alunos em Atenção / Risco",
-      "valor": "8 Aluno(s)",
+      "valor": "5 Aluno(s)",
       "subtexto": "Com frequência abaixo de 75%",
       "icone": "fa-triangle-exclamation",
       "cor": "rose"
@@ -50,7 +50,7 @@
       "Google": "Sim",
       "Faltas_Aulas": 131,
       "Faltas_Dias": 13.1,
-      "Presenca_Pct": 57.7,
+      "Presenca_Pct": 59.1,
       "Atrasos": 3,
       "Situacao": "Atenção (50-74%)",
       "Nivel": "atencao"
@@ -61,8 +61,8 @@
       "Google": "Sim",
       "Faltas_Aulas": 120,
       "Faltas_Dias": 12.0,
-      "Presenca_Pct": 61.3,
-      "Atrasos": 1,
+      "Presenca_Pct": 62.5,
+      "Atrasos": 2,
       "Situacao": "Atenção (50-74%)",
       "Nivel": "atencao"
     },
@@ -70,9 +70,9 @@
       "Nome": "GUS**** SPO****",
       "Turma": "3° Semestre",
       "Google": "Sim",
-      "Faltas_Aulas": 97,
-      "Faltas_Dias": 9.7,
-      "Presenca_Pct": 68.7,
+      "Faltas_Aulas": 107,
+      "Faltas_Dias": 10.7,
+      "Presenca_Pct": 66.6,
       "Atrasos": 6,
       "Situacao": "Atenção (50-74%)",
       "Nivel": "atencao"
@@ -83,7 +83,7 @@
       "Google": "Sim",
       "Faltas_Aulas": 93,
       "Faltas_Dias": 9.3,
-      "Presenca_Pct": 70.0,
+      "Presenca_Pct": 70.9,
       "Atrasos": 6,
       "Situacao": "Atenção (50-74%)",
       "Nivel": "atencao"
@@ -94,7 +94,7 @@
       "Google": "Sim",
       "Faltas_Aulas": 88,
       "Faltas_Dias": 8.8,
-      "Presenca_Pct": 71.6,
+      "Presenca_Pct": 72.5,
       "Atrasos": 6,
       "Situacao": "Atenção (50-74%)",
       "Nivel": "atencao"
@@ -105,10 +105,10 @@
       "Google": "Sim",
       "Faltas_Aulas": 79,
       "Faltas_Dias": 7.9,
-      "Presenca_Pct": 74.5,
+      "Presenca_Pct": 75.3,
       "Atrasos": 2,
-      "Situacao": "Atenção (50-74%)",
-      "Nivel": "atencao"
+      "Situacao": "Regular (≥ 75%)",
+      "Nivel": "normal"
     },
     {
       "Nome": "MAR**** MOR**** MO***",
@@ -116,10 +116,10 @@
       "Google": "Sim",
       "Faltas_Aulas": 79,
       "Faltas_Dias": 7.9,
-      "Presenca_Pct": 74.5,
+      "Presenca_Pct": 75.3,
       "Atrasos": 2,
-      "Situacao": "Atenção (50-74%)",
-      "Nivel": "atencao"
+      "Situacao": "Regular (≥ 75%)",
+      "Nivel": "normal"
     },
     {
       "Nome": "PIE*** RIB**** TAV****",
@@ -127,19 +127,41 @@
       "Google": "Sim",
       "Faltas_Aulas": 78,
       "Faltas_Dias": 7.8,
-      "Presenca_Pct": 74.8,
+      "Presenca_Pct": 75.6,
       "Atrasos": 2,
-      "Situacao": "Atenção (50-74%)",
-      "Nivel": "atencao"
+      "Situacao": "Regular (≥ 75%)",
+      "Nivel": "normal"
     },
     {
       "Nome": "GRA****** SAN*** CAV******* LI**",
       "Turma": "3° Semestre",
       "Google": "Sim",
-      "Faltas_Aulas": 63,
-      "Faltas_Dias": 6.3,
+      "Faltas_Aulas": 65,
+      "Faltas_Dias": 6.5,
       "Presenca_Pct": 79.7,
       "Atrasos": 4,
+      "Situacao": "Regular (≥ 75%)",
+      "Nivel": "normal"
+    },
+    {
+      "Nome": "THA*** COR**** DO* SAN***",
+      "Turma": "3° Semestre",
+      "Google": "Sim",
+      "Faltas_Aulas": 57,
+      "Faltas_Dias": 5.7,
+      "Presenca_Pct": 82.2,
+      "Atrasos": 4,
+      "Situacao": "Regular (≥ 75%)",
+      "Nivel": "normal"
+    },
+    {
+      "Nome": "ER** ROD****** MO** COR***",
+      "Turma": "3° Semestre",
+      "Google": "Sim",
+      "Faltas_Aulas": 54,
+      "Faltas_Dias": 5.4,
+      "Presenca_Pct": 83.1,
+      "Atrasos": 10,
       "Situacao": "Regular (≥ 75%)",
       "Nivel": "normal"
     },
@@ -149,19 +171,8 @@
       "Google": "Sim",
       "Faltas_Aulas": 54,
       "Faltas_Dias": 5.4,
-      "Presenca_Pct": 82.6,
+      "Presenca_Pct": 83.1,
       "Atrasos": 5,
-      "Situacao": "Regular (≥ 75%)",
-      "Nivel": "normal"
-    },
-    {
-      "Nome": "THA*** COR**** DO* SAN***",
-      "Turma": "3° Semestre",
-      "Google": "Sim",
-      "Faltas_Aulas": 53,
-      "Faltas_Dias": 5.3,
-      "Presenca_Pct": 82.9,
-      "Atrasos": 4,
       "Situacao": "Regular (≥ 75%)",
       "Nivel": "normal"
     },
@@ -171,19 +182,8 @@
       "Google": "Sim",
       "Faltas_Aulas": 53,
       "Faltas_Dias": 5.3,
-      "Presenca_Pct": 82.9,
+      "Presenca_Pct": 83.4,
       "Atrasos": 2,
-      "Situacao": "Regular (≥ 75%)",
-      "Nivel": "normal"
-    },
-    {
-      "Nome": "ER** ROD****** MO** COR***",
-      "Turma": "3° Semestre",
-      "Google": "Sim",
-      "Faltas_Aulas": 52,
-      "Faltas_Dias": 5.2,
-      "Presenca_Pct": 83.2,
-      "Atrasos": 10,
       "Situacao": "Regular (≥ 75%)",
       "Nivel": "normal"
     },
@@ -193,7 +193,7 @@
       "Google": "Sim",
       "Faltas_Aulas": 42,
       "Faltas_Dias": 4.2,
-      "Presenca_Pct": 86.5,
+      "Presenca_Pct": 86.9,
       "Atrasos": 2,
       "Situacao": "Regular (≥ 75%)",
       "Nivel": "normal"
@@ -202,9 +202,9 @@
       "Nome": "BIA*** TE*** DA SI***",
       "Turma": "3° Semestre",
       "Google": "Sim",
-      "Faltas_Aulas": 40,
-      "Faltas_Dias": 4.0,
-      "Presenca_Pct": 87.1,
+      "Faltas_Aulas": 41,
+      "Faltas_Dias": 4.1,
+      "Presenca_Pct": 87.2,
       "Atrasos": 10,
       "Situacao": "Regular (≥ 75%)",
       "Nivel": "normal"
@@ -215,7 +215,7 @@
       "Google": "Sim",
       "Faltas_Aulas": 36,
       "Faltas_Dias": 3.6,
-      "Presenca_Pct": 88.4,
+      "Presenca_Pct": 88.8,
       "Atrasos": 8,
       "Situacao": "Regular (≥ 75%)",
       "Nivel": "normal"
@@ -226,8 +226,19 @@
       "Google": "Sim",
       "Faltas_Aulas": 26,
       "Faltas_Dias": 2.6,
-      "Presenca_Pct": 91.6,
+      "Presenca_Pct": 91.9,
       "Atrasos": 8,
+      "Situacao": "Regular (≥ 75%)",
+      "Nivel": "normal"
+    },
+    {
+      "Nome": "MA*** EDU**** AMA*** SAN***",
+      "Turma": "3° Semestre",
+      "Google": "Sim",
+      "Faltas_Aulas": 24,
+      "Faltas_Dias": 2.4,
+      "Presenca_Pct": 92.5,
+      "Atrasos": 2,
       "Situacao": "Regular (≥ 75%)",
       "Nivel": "normal"
     },
@@ -237,7 +248,7 @@
       "Google": "Sim",
       "Faltas_Aulas": 24,
       "Faltas_Dias": 2.4,
-      "Presenca_Pct": 92.3,
+      "Presenca_Pct": 92.5,
       "Atrasos": 1,
       "Situacao": "Regular (≥ 75%)",
       "Nivel": "normal"
@@ -248,8 +259,19 @@
       "Google": "Sim",
       "Faltas_Aulas": 23,
       "Faltas_Dias": 2.3,
-      "Presenca_Pct": 92.6,
+      "Presenca_Pct": 92.8,
       "Atrasos": 4,
+      "Situacao": "Regular (≥ 75%)",
+      "Nivel": "normal"
+    },
+    {
+      "Nome": "LA** GO*** DE LI**",
+      "Turma": "1° Semestre",
+      "Google": "Sim",
+      "Faltas_Aulas": 22,
+      "Faltas_Dias": 2.2,
+      "Presenca_Pct": 93.1,
+      "Atrasos": 1,
       "Situacao": "Regular (≥ 75%)",
       "Nivel": "normal"
     },
@@ -259,29 +281,7 @@
       "Google": "Sim",
       "Faltas_Aulas": 20,
       "Faltas_Dias": 2.0,
-      "Presenca_Pct": 93.5,
-      "Atrasos": 2,
-      "Situacao": "Regular (≥ 75%)",
-      "Nivel": "normal"
-    },
-    {
-      "Nome": "LA** GO*** DE LI**",
-      "Turma": "1° Semestre",
-      "Google": "Sim",
-      "Faltas_Aulas": 15,
-      "Faltas_Dias": 1.5,
-      "Presenca_Pct": 95.2,
-      "Atrasos": 1,
-      "Situacao": "Regular (≥ 75%)",
-      "Nivel": "normal"
-    },
-    {
-      "Nome": "MA*** EDU**** AMA*** SAN***",
-      "Turma": "3° Semestre",
-      "Google": "Sim",
-      "Faltas_Aulas": 14,
-      "Faltas_Dias": 1.4,
-      "Presenca_Pct": 95.5,
+      "Presenca_Pct": 93.8,
       "Atrasos": 2,
       "Situacao": "Regular (≥ 75%)",
       "Nivel": "normal"
@@ -290,10 +290,21 @@
       "Nome": "VIN***** AL*** RO*** DO* SAN***",
       "Turma": "3° Semestre",
       "Google": "Sim",
+      "Faltas_Aulas": 15,
+      "Faltas_Dias": 1.5,
+      "Presenca_Pct": 95.3,
+      "Atrasos": 3,
+      "Situacao": "Regular (≥ 75%)",
+      "Nivel": "normal"
+    },
+    {
+      "Nome": "REB*** GON****** LU**",
+      "Turma": "1° Semestre",
+      "Google": "Sim",
       "Faltas_Aulas": 10,
       "Faltas_Dias": 1.0,
-      "Presenca_Pct": 96.8,
-      "Atrasos": 3,
+      "Presenca_Pct": 96.9,
+      "Atrasos": 2,
       "Situacao": "Regular (≥ 75%)",
       "Nivel": "normal"
     },
@@ -303,19 +314,8 @@
       "Google": "Sim",
       "Faltas_Aulas": 10,
       "Faltas_Dias": 1.0,
-      "Presenca_Pct": 96.8,
+      "Presenca_Pct": 96.9,
       "Atrasos": 1,
-      "Situacao": "Regular (≥ 75%)",
-      "Nivel": "normal"
-    },
-    {
-      "Nome": "REB*** GON****** LU**",
-      "Turma": "1° Semestre",
-      "Google": "Sim",
-      "Faltas_Aulas": 9,
-      "Faltas_Dias": 0.9,
-      "Presenca_Pct": 97.1,
-      "Atrasos": 2,
       "Situacao": "Regular (≥ 75%)",
       "Nivel": "normal"
     },
@@ -331,23 +331,23 @@
       "Nivel": "normal"
     },
     {
+      "Nome": "DI*** BAP***** DA SI*** DO CA***",
+      "Turma": "1° Semestre",
+      "Google": "Sim",
+      "Faltas_Aulas": 3,
+      "Faltas_Dias": 0.3,
+      "Presenca_Pct": 99.1,
+      "Atrasos": 1,
+      "Situacao": "Regular (≥ 75%)",
+      "Nivel": "normal"
+    },
+    {
       "Nome": "QUE*** OLI***** DO* SAN***",
       "Turma": "1° Semestre",
       "Google": "Sim",
       "Faltas_Aulas": 2,
       "Faltas_Dias": 0.2,
       "Presenca_Pct": 99.4,
-      "Atrasos": 1,
-      "Situacao": "Regular (≥ 75%)",
-      "Nivel": "normal"
-    },
-    {
-      "Nome": "DI*** BAP***** DA SI*** DO CA***",
-      "Turma": "1° Semestre",
-      "Google": "Sim",
-      "Faltas_Aulas": 1,
-      "Faltas_Dias": 0.1,
-      "Presenca_Pct": 99.7,
       "Atrasos": 1,
       "Situacao": "Regular (≥ 75%)",
       "Nivel": "normal"
